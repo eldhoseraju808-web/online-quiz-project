@@ -1,0 +1,76 @@
+.teacher-container {
+  min-height: 100vh;
+  background-image: url("https://images.unsplash.com/photo-1588072432836-e10032774350"); /* 👈 Change image here */
+  background-size: cover;
+  background-position: center;
+}
+
+.teacher-overlay {
+  min-height: 100vh;
+  background: rgba(255, 255, 255, 0.58);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.teacher-card {
+  background: white;
+  padding: 3rem 3.5rem;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+  max-width: 900px;
+  width: 100%;
+  text-align: center;
+}
+
+.teacher-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #1f2933;
+  margin-bottom: 8px;
+}
+
+.teacher-subtitle {
+  font-size: 1.05rem;
+  color: #4b5563;
+  margin-bottom: 30px;
+}
+
+.teacher-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.teacher-box {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 25px 20px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  text-align: center;
+}
+
+.teacher-box span {
+  font-size: 2rem;
+}
+
+.teacher-box h3 {
+  margin-top: 10px;
+  margin-bottom: 6px;
+  font-size: 1.1rem;
+  color: #111827;
+}
+
+.teacher-box p {
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+.teacher-box:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+  background: #f0f7ff;
+}

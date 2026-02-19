@@ -1,0 +1,135 @@
+.admin-page {
+  min-height: 100vh;
+  background: linear-gradient(to right, #232526, #414345);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.admin-card {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 750px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.admin-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.input-box {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.options-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.add-btn {
+  width: 100%;
+  padding: 12px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.save-btn {
+  margin-top: 15px;
+  width: 100%;
+  padding: 12px;
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+
+
+
+.createquiz-container {
+  min-height: 100vh;
+  background-image: url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3"); /* 👈 Change image here */
+  background-size: cover;
+  background-position: center;
+}
+
+.createquiz-overlay {
+  min-height: 100vh;
+  background: rgba(255, 255, 255, 0.88);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.createquiz-card {
+  background: white;
+  padding: 3rem 3.5rem;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+  max-width: 480px;
+  width: 100%;
+  text-align: center;
+}
+
+.createquiz-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1f2933;
+  margin-bottom: 8px;
+}
+
+.createquiz-subtitle {
+  font-size: 1rem;
+  color: #4b5563;
+  margin-bottom: 25px;
+}
+
+.createquiz-input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 0.95rem;
+}
+
+.createquiz-input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37,99,235,0.15);
+}
+
+.createquiz-btn {
+  width: 100%;
+  margin-top: 10px;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.createquiz-btn:hover {
+  background: #1e40af;
+}
